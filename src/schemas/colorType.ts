@@ -1,7 +1,7 @@
-import { defineType, defineField } from 'sanity'
+import { defineType, defineField, type ObjectDefinition } from 'sanity'
 import { CustomColorPicker } from '../components/ColorInput'
 
-export const colorType = defineType({
+export const colorType: ObjectDefinition = defineType({
   name: 'color',
   title: 'Color',
   type: 'object',

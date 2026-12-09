@@ -1,6 +1,6 @@
 # Sanity Plugin Color Input
 
-A beautifully designed, premium, and highly customizable color picker plugin for **Sanity Studio v3, v4, v5, and v6**.
+A beautifully designed, premium, and highly customizable color picker plugin for **Sanity Studio v6 and v7**.
 Supports solid colors and linear gradients.
 
 ## Documentation
